@@ -1,13 +1,10 @@
 {
   "date": "2026-12-24",
   "topics": [
-    "topic21",
-    "topic5",
-    "topic4",
     "topic17"
   ],
   "profile": "mobile_normal",
   "wordsPerTopic": 2,
   "autoStart": true,
-  "autoStartCycles": 0
+  "autoStartCycles": 1
 }
