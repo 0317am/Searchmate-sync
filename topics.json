@@ -1,6 +1,6 @@
 {
  "version": 3,
- "updated": "2026-11-20",
+ "updated": "2026-12-27",
  "topics": {
   "topic1": {
    "name": "Used Car",
@@ -2762,6 +2762,12 @@
     "Clothes in French",
     "Shoes in German",
     "Phone in Italian"
+   ]
+  },
+  "topic37": {
+   "name": "Amazon de keywords",
+   "words": [
+    "Test"
    ]
   }
  }
